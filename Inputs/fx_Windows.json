@@ -1,0 +1,54 @@
+{
+   "win32_libraries": [
+      "user32.dll", "kernel32.dll", "gdi32.dll", "advapi32.dll", 
+      "shell32.dll", "comctl32.dll", "winspool.drv", "comdlg32.dll"
+   ],
+   "win32_functions": {
+      "user32.dll": [
+         "CreateWindow", "CreateWindowExA", "CreateWindowExW", "DestroyWindow",
+         "ShowWindow", "UpdateWindow", "EnableWindow", "IsWindowVisible",
+         "SetFocus", "GetFocus", "SetActiveWindow", "SetWindowTextA", "SetWindowTextW",
+         "GetWindowTextA", "GetWindowTextW", "SendMessageA", "SendMessageW",
+         "PostMessageA", "PostMessageW", "MessageBoxA", "MessageBoxW",
+         "GetSystemMetrics", "SystemParametersInfoA", "FindWindowA", "FindWindowW",
+         "GetDC", "ReleaseDC", "InvalidateRect", "SetTimer", "KillTimer"
+      ],
+      "kernel32.dll": [
+         "GetVersionExA", "GetVersionExW", "GetSystemInfo", "GetLocalTime",
+         "GetSystemTime", "Sleep", "LoadLibraryA", "LoadLibraryW", "FreeLibrary",
+         "GetProcAddress", "GetLastError", "GetComputerNameA", "GetComputerNameW",
+         "GetUserNameA", "GetUserNameW", "GetEnvironmentVariableA", "SetEnvironmentVariableA",
+         "CreateDirectoryA", "RemoveDirectoryA", "DeleteFileA", "CopyFileA", "MoveFileA"
+      ],
+      "gdi32.dll": [
+         "CreateFontA", "SelectObject", "DeleteObject", "BitBlt", 
+         "GetStockObject", "SetTextColor", "SetBkColor", "TextOutA"
+      ],
+      "advapi32.dll": [
+         "RegOpenKeyExA", "RegCloseKey", "RegQueryValueExA", "RegSetValueExA",
+         "GetUserNameA"
+      ],
+      "shell32.dll": [
+         "ShellExecuteA", "ShellExecuteW", "ShellExecuteEx", "ShellExecuteExA", "ShellExecuteExW",
+         "SHGetFolderPathA", "SHBrowseForFolderA"
+      ],
+      "comctl32.dll": [
+         "InitCommonControls", "InitCommonControlsEx", "ImageList_Create",
+         "ImageList_Destroy", "ImageList_Add", "ImageList_Remove", "ImageList_Draw",
+         "CreateStatusWindowA", "CreateStatusWindowW", "CreateToolbarEx", "PropertySheetA",
+         "PropertySheetW", "CreateMRUListW", "AddMRUStringW", "FreeMRUList",
+         "CreateMappedBitmap", "DrawStatusTextA", "_TrackMouseEvent"
+      ],
+      "winspool.drv": [
+         "OpenPrinterA", "ClosePrinter", "StartDocPrinterA", "EndDocPrinter",
+         "StartPagePrinter", "EndPagePrinter", "WritePrinter"
+      ],
+      "comdlg32.dll": [
+         "ChooseColorA", "ChooseColorW", "ChooseFontA", "ChooseFontW", 
+         "CommDlgExtendedError", "FindTextA", "FindTextW", "GetFileTitleA",
+         "GetFileTitleW", "GetOpenFileNameA", "GetOpenFileNameW", "GetSaveFileNameA",
+         "GetSaveFileNameW", "PageSetupDlgA", "PageSetupDlgW", "PrintDlgA", "PrintDlgW",
+         "PrintDlgExA", "PrintDlgExW", "ReplaceTextA", "ReplaceTextW"
+      ]
+   }
+}

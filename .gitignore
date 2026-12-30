@@ -1,0 +1,11 @@
+/Workspace/
+.env
+Workspace*.*
+/outputs/temp/
+/Tools/__pycache__/
+*.pyc
+.obsidian/
+.vscode/
+Borrador/
+*.rar
+.claude/settings.local.json

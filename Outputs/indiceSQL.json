@@ -1,0 +1,155 @@
+{
+  "configuracion": {
+    "archivo": "D:\\ProyectosAGD\\ReqMauro\\Workspace\\SQL\\TablasSQL.sql",
+    "fechaArchivo": "2026-11-24T11:42:18",
+    "BaseDatos": "Originacion_New"
+  },
+  "tablasSQL": [
+    {
+      "tabla": "AUDITOR",
+      "clave": [],
+      "empresaEnClave": 0,
+      "empresaFueraClave": 1,
+      "plantaEnClave": 0,
+      "plantaFueraClave": 1,
+      "matchClaveIN": [],
+      "matchClaveOUT": [
+        "empresa_audit",
+        "planta_audit"
+      ]
+    },
+    {
+      "tabla": "AUDITORIABOQUILLEO",
+      "clave": [
+        "Empresa",
+        "Planta",
+        "Producto",
+        "Nro_Muestra"
+      ],
+      "empresaEnClave": 1,
+      "empresaFueraClave": 0,
+      "plantaEnClave": 1,
+      "plantaFueraClave": 0,
+      "matchClaveIN": [
+        "Empresa",
+        "Planta"
+      ],
+      "matchClaveOUT": []
+    },
+    {
+      "tabla": "AUDITORIAHUMEDIMETRO",
+      "clave": [
+        "Empresa",
+        "Planta",
+        "Producto",
+        "CodHum",
+        "Desde",
+        "Hasta",
+        "Nro_Muestra"
+      ],
+      "empresaEnClave": 1,
+      "empresaFueraClave": 0,
+      "plantaEnClave": 1,
+      "plantaFueraClave": 0,
+      "matchClaveIN": [
+        "Empresa",
+        "Planta"
+      ],
+      "matchClaveOUT": []
+    },
+    {
+      "tabla": "AUDITORIAIND",
+      "clave": [
+        "Empresa",
+        "Planta",
+        "Producto",
+        "Nro_Muestra"
+      ],
+      "empresaEnClave": 1,
+      "empresaFueraClave": 0,
+      "plantaEnClave": 1,
+      "plantaFueraClave": 0,
+      "matchClaveIN": [
+        "Empresa",
+        "Planta"
+      ],
+      "matchClaveOUT": []
+    },
+    {
+      "tabla": "AUDITORIAINTEXT",
+      "clave": [
+        "Empresa",
+        "Planta",
+        "Producto",
+        "TipoAnalisis",
+        "EsVagon",
+        "Nro_Muestra"
+      ],
+      "empresaEnClave": 1,
+      "empresaFueraClave": 0,
+      "plantaEnClave": 1,
+      "plantaFueraClave": 0,
+      "matchClaveIN": [
+        "Empresa",
+        "Planta"
+      ],
+      "matchClaveOUT": []
+    },
+    {
+      "tabla": "CAMPMC",
+      "clave": [],
+      "empresaEnClave": 0,
+      "empresaFueraClave": 1,
+      "plantaEnClave": 0,
+      "plantaFueraClave": 1,
+      "matchClaveIN": [],
+      "matchClaveOUT": [
+        "empresa_campmc",
+        "planta_campmc"
+      ]
+    },
+    {
+      "tabla": "CAMPOS",
+      "clave": [
+        "EMPRESA_CODIGO",
+        "PLANTA_CODIGO",
+        "CAMPO_CODIGO"
+      ],
+      "empresaEnClave": 1,
+      "empresaFueraClave": 0,
+      "plantaEnClave": 1,
+      "plantaFueraClave": 0,
+      "matchClaveIN": [
+        "EMPRESA_CODIGO",
+        "PLANTA_CODIGO"
+      ],
+      "matchClaveOUT": []
+    },
+    {
+      "tabla": "CAMSUS",
+      "clave": [
+        "Camsus_pat"
+      ],
+      "empresaEnClave": 0,
+      "empresaFueraClave": 0,
+      "plantaEnClave": 0,
+      "plantaFueraClave": 1,
+      "matchClaveIN": [],
+      "matchClaveOUT": [
+        "Camsus_planta"
+      ]
+    },
+    {
+      "tabla": "ETAPAS",
+      "clave": [
+        "ETAPA_CODIGO"
+      ],
+      "empresaEnClave": 0,
+      "empresaFueraClave": 0,
+      "plantaEnClave": 0,
+      "plantaFueraClave": 0,
+      "matchClaveIN": [],
+      "matchClaveOUT": []
+    }
+  ]
+}

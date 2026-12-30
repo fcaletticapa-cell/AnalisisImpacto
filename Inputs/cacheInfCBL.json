@@ -1,0 +1,3219 @@
+{
+  "configuracion": {
+    "grupoTablas": "Todos",
+    "grupoPgms": "Todos",
+    "carpetaFuentes": "D:\\ProyectosAGD\\ReqMauro\\Workspace\\fuentes",
+    "modoRespuesta": "Todos"
+  },
+  "programas": [
+    {
+      "archivo": "AUDITOR.CBL",
+      "ultimaModif": "06/09/2023 11:15:34",
+      "tablas": [
+        {
+          "tablaSQL": "AUDITOR",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-AUDITOR",
+          "archivoXFD": "auditor.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "MSG.CBL",
+      "ultimaModif": "18/12/2026 16:25:24",
+      "tablas": []
+    },
+    {
+      "archivo": "PL-203.CBL",
+      "ultimaModif": "21/12/2026 09:41:48",
+      "tablas": [
+        {
+          "tablaSQL": "AUDITOR",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-AUDITOR",
+          "archivoXFD": "auditor.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ETAPA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-ETAPA",
+          "archivoXFD": "etapa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "PL-204.CBL",
+      "ultimaModif": "26/10/2006 09:26:56",
+      "tablas": [
+        {
+          "tablaSQL": "ETAPA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-ETAPA",
+          "archivoXFD": "etapa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "PL-205.cbl",
+      "ultimaModif": "01/12/2026 13:58:38",
+      "tablas": [
+        {
+          "tablaSQL": "AUDITOR",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-AUDITOR",
+          "archivoXFD": "auditor.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CIRCUITO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CIRCUITO",
+          "archivoXFD": "circuito.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CIRCUITO1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CIRCUITO1",
+          "archivoXFD": "circuito1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CIRCUITOTIPOOPERACION",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "DELETE",
+                "INSERT",
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONTRACO",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-CONTRACO",
+          "archivoXFD": "contraco.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "COSE",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-COSE",
+          "archivoXFD": "cose.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "COSE1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-COSE1",
+          "archivoXFD": "cose1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "EMPRESA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-EMPRESA",
+          "archivoXFD": "empresa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ETAPA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-ETAPA",
+          "archivoXFD": "etapa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "MAIL",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-MAIL",
+          "archivoXFD": "mail.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "MODEL",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-MODEL",
+          "archivoXFD": "model.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PARPLA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PARPLA",
+          "archivoXFD": "parpla.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PARPLANEW",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PARPLANEW",
+          "archivoXFD": "parplanew.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLANTA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLANTA",
+          "archivoXFD": "planta.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLANTA3",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLANTA3",
+          "archivoXFD": "planta3.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PRODUCTO",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-PRODUCTO",
+          "archivoXFD": "producto.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PSCCOMBINACERTIF",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PSCCOMBINACERTIF",
+          "archivoXFD": "psccombinacertif.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "RUBROS",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-RUBROS",
+          "archivoXFD": "rubros.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "SILOS",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-SILOS",
+          "archivoXFD": "silos.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "SILOS_SUSTENTABLES",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "SOBRES",
+          "indiceReferencia": "SQL",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TIPO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-TIPO",
+          "archivoXFD": "tipo.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "PL-206.cbl",
+      "ultimaModif": "01/12/2026 13:57:51",
+      "tablas": [
+        {
+          "tablaSQL": "AGROINSUMOSVIAJES",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ALEATORIOS",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ANALISIS",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-ANALISIS",
+          "archivoXFD": "analisis.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ANALISIS1",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-ANALISIS1",
+          "archivoXFD": "analisis1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ANALOBS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-ANALOBS",
+          "archivoXFD": "analobs.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ASOCIA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-ASOCIA",
+          "archivoXFD": "asocia.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ASOCIA_CUIT_CLIENTE",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AUDCUP",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-AUDCUP",
+          "archivoXFD": "audcup.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AUDDIST",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-AUDDIST",
+          "archivoXFD": "auddist.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AuditaTiempo",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AUDITOR",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-AUDITOR",
+          "archivoXFD": "auditor.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "Auditoria_Analisis",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AUTORIZACIONDECIRCUITOS",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AUTORIZAPEAJE",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AutorizaTransportesAutogestion",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "AUTORTL",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMACO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMACO",
+          "archivoXFD": "camaco.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMCOS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMCOS",
+          "archivoXFD": "camcos.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIANUL",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIANUL",
+          "archivoXFD": "camianul.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIINX",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIINX",
+          "archivoXFD": "camiinx.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIONES",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIONES",
+          "archivoXFD": "camiones.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIONES12",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIONES12",
+          "archivoXFD": "camiones12.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIONES13",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIONES13",
+          "archivoXFD": "camiones13.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIONES3",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIONES3",
+          "archivoXFD": "camiones3.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIPRET",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIPRET",
+          "archivoXFD": "camipret.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMIPRET12",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMIPRET12",
+          "archivoXFD": "camipret12.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "DELETE",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMPMC",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMPMC",
+          "archivoXFD": "campmc.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CAMSUS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CAMSUS",
+          "archivoXFD": "camsus.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CategoriaTarjetas",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CategoriaTarjetasCircuitos",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CategoriaVehiculo",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CategoriaVehiculoPorPatente",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CategoriaVehiculoPorTurno",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CIRCUITO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CIRCUITO",
+          "archivoXFD": "circuito.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CIRCUITO1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CIRCUITO1",
+          "archivoXFD": "circuito1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CircuitoProducto",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CircuitoTipoOperacion",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CircularAppointments",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CircularEnvioDeInfo",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CLIENTES1",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-CLIENTE1",
+          "archivoXFD": "clientes1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONDUC",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CONDUC",
+          "archivoXFD": "conduc.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "confControlDocTransporte",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONTACTO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CONTACTO",
+          "archivoXFD": "contacto.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONTE",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CONTE",
+          "archivoXFD": "conte.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONTRACO",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-CONTRACO",
+          "archivoXFD": "contraco.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONTRATO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CONTRATO",
+          "archivoXFD": "contrato.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONVENIO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CONVENIO",
+          "archivoXFD": "convenio.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONVENIOSCAMPO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CONVENIOSCAMPO",
+          "archivoXFD": "convenioscampo.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CONVENIO_VALIDOS_CIRCUITOS",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "COSE",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-COSE",
+          "archivoXFD": "cose.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "COSE1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-COSE1",
+          "archivoXFD": "cose1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CPDIGITALINGRESO",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CPEAUTOMOTOR",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CPEAUTOMOTORDG",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CPECONFARRIBO",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CPEUNAGRO",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CTLBANDA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CTLBANDA",
+          "archivoXFD": "ctlbanda.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CTLFILA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-CTLFILA",
+          "archivoXFD": "ctlfila.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CUPACO",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-CUPACO",
+          "archivoXFD": "cupaco.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CuposDet",
+          "indiceReferencia": "SQL",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "CuposDet1",
+          "indiceReferencia": "SQL",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "dbo",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DEFANAL",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-DEFANAL",
+          "archivoXFD": "defanal.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DEFCUP",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-DEFCUP",
+          "archivoXFD": "defcup.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DESTINOSSUSPENDIDOS",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DISNES",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-DISNES",
+          "archivoXFD": "disnes.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DISTRAN",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-DISTRAN",
+          "archivoXFD": "distran.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DOCUMENTOCONDUCTOR",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DOCUMENTOTRANSPORTE",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "documentoVehiculo",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "DomiciliosDG",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "EMICPNEW",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-EMICPNEW",
+          "archivoXFD": "emicpnew.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "EMPRERELA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-EMPRERELA",
+          "archivoXFD": "emprerela.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "EMPRESA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-EMPRESA",
+          "archivoXFD": "empresa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ETAPA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-ETAPA",
+          "archivoXFD": "etapa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "EXCEPCOMPR",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-EXCEPCOM",
+          "archivoXFD": "excepcompr.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "F0150",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "F0150",
+          "archivoXFD": "f0150.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "F4209",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "F4209",
+          "archivoXFD": "f4209.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "F4211",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "F4211",
+          "archivoXFD": "f4211.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "F4215",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "F4215",
+          "archivoXFD": "f4215.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "F4941",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "F4941",
+          "archivoXFD": "f4941.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "F4960",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "F4960",
+          "archivoXFD": "f4960.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "FAGCPORT",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-FAGCPORT",
+          "archivoXFD": "fagcport.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "FILE1-XML",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "XML-AR-XML",
+          "archivoXFD": "file1_xml.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "FORMER",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-FORMER",
+          "archivoXFD": "former.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "GRUPOASOCITEM",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "GrupoTransporte",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "GrupoTransporteUsuarios",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "HABILC",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-HABILC",
+          "archivoXFD": "habilc.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "IMPRES",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-IMPRES",
+          "archivoXFD": "impres.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "IngresoDestinatarios",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "INGRESOREDUCIDO",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "DELETE",
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "INSUMOS_TURNO",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "KONTE",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-KONTE",
+          "archivoXFD": "konte.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "LISTADO616",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "LISTADO",
+          "archivoXFD": "listado616.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "LOCALIDADAFIP",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-LOCALIDADAFIP",
+          "archivoXFD": "localidadafip.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "LOCKBAL",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "LOGROM",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-LOGROM",
+          "archivoXFD": "logrom.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "MAIL",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-MAIL",
+          "archivoXFD": "mail.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "MENSA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-MENSA",
+          "archivoXFD": "mensa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "MERMAS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-MERMAS",
+          "archivoXFD": "mermas.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "MOVIMIENTOS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-MOVIMIENTOS",
+          "archivoXFD": "movimientos.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "NovComandos",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "NUMEROS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-NUMEROS",
+          "archivoXFD": "numeros.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "OPERAT",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-OPERAT",
+          "archivoXFD": "operat.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "ORCAR",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-ORCAR",
+          "archivoXFD": "orcar.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PARPLA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PARPLA",
+          "archivoXFD": "parpla.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PARPLANEW",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PARPLANEW",
+          "archivoXFD": "parplanew.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PATENTE",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PATENTE",
+          "archivoXFD": "patente.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PATENTES_AUTORIZADAS",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PDESPA1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "PDESPA1",
+          "archivoXFD": "pdespa1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "pdespa11",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PEAJE",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PESOPEN",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PESOPEN",
+          "archivoXFD": "pesopen.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLANTA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLANTA",
+          "archivoXFD": "planta.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLANTA1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLANTA1",
+          "archivoXFD": "planta1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLANTA2",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLANTA2",
+          "archivoXFD": "planta2.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLANTA3",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLANTA3",
+          "archivoXFD": "planta3.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PlantasAFIP",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLAYA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLAYA",
+          "archivoXFD": "playa.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PLAYA1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PLAYA1",
+          "archivoXFD": "playa1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PORTE",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-PORTE",
+          "archivoXFD": "porte.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PORTE1",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-PORTE1",
+          "archivoXFD": "porte1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PORTE2",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-PORTE2",
+          "archivoXFD": "porte2.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "POSTAL1",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-POSTALES1",
+          "archivoXFD": "postal1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PRODUCTO",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-PRODUCTO",
+          "archivoXFD": "producto.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PRODUCTO2",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PRODUCTO2",
+          "archivoXFD": "producto2.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PRODUCTO6",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PRODUCTO6",
+          "archivoXFD": "producto6.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PROVINCIA",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-PROVINCIA",
+          "archivoXFD": "provincia.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PSCAMPOS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PSCAMPOS",
+          "archivoXFD": "pscampos.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PSCOMBINAPRODUCTO",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PSCONFIG",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PSCONFIG",
+          "archivoXFD": "psconfig.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PSDCOMBINACERTIF",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PSDCOMBINACERTIF",
+          "archivoXFD": "psdcombinacertif.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PSSTOCK",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-PSSTOCK",
+          "archivoXFD": "psstock.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "REWRITE"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PUESTOS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PUESTOS",
+          "archivoXFD": "puestos.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "PUESTOS1",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-PUESTOS1",
+          "archivoXFD": "puestos1.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "REGAUDBOQ",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "REGAUDCONTROLPESO",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "RUBROS",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-RUBROS",
+          "archivoXFD": "rubros.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "SILOS",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-SILOS",
+          "archivoXFD": "silos.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "SILOS_SUSTENTABLES",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "SOLICITUD",
+          "indiceReferencia": "XFD/SQL",
+          "tablaCobol": "AR-SOLICITUD",
+          "archivoXFD": "solicitud.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "SUCURSAL",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TAGWS",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-TAGWS",
+          "archivoXFD": "tagws.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START"
+              ]
+            },
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TarjetasPlanta",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TEMPO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-WORKC",
+          "archivoXFD": "tempo.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "START",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TICENT",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-TICENT",
+          "archivoXFD": "ticent.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TIPO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-TIPO",
+          "archivoXFD": "tipo.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TIPOVEHICULO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-TIPO-VEHICULO",
+          "archivoXFD": "tipovehiculo.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TipoVehiculoMani",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TipoVehiculoPorTransporte",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TipoVehiculoPorTurno",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TipoVehiculoPorTurnoMani",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "INSERT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TOLVA",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-TOLVA",
+          "archivoXFD": "tolva.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "REWRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TRANSPOR",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-TRANSPOR",
+          "archivoXFD": "transpor.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ",
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "TURNOSTRANSITOS",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "DELETE",
+                "SELECT",
+                "UPDATE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "USUARIO",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-USUARIO",
+          "archivoXFD": "usuario.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE",
+                "READ"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "VariedadCircuito",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "VEO061",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "VEO",
+          "archivoXFD": "veo061.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "OPEN",
+                "CLOSE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "WS-IDA2",
+          "indiceReferencia": "XFD",
+          "tablaCobol": "AR-XML2",
+          "archivoXFD": "ws_ida2.xfd",
+          "Accesos": [
+            {
+              "tipoAcceso": "NATIVO",
+              "operaciones": [
+                "WRITE"
+              ]
+            }
+          ]
+        },
+        {
+          "tablaSQL": "WSCAMIPRETPROCESADOS",
+          "indiceReferencia": "Desconocido",
+          "tablaCobol": null,
+          "archivoXFD": null,
+          "Accesos": [
+            {
+              "tipoAcceso": "EMBEBIDO",
+              "operaciones": [
+                "SELECT"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

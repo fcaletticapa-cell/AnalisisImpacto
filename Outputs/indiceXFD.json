@@ -1,0 +1,169 @@
+{
+  "configuracion": {
+    "carpetaXFD": "D:\\ProyectosAGD\\ReqMauro\\Workspace\\XFD",
+    "FechaGeneracion": "2026-12-15T23:17:40"
+  },
+  "archivosXFD": [
+    {
+      "archivoXFD": "auditor.xfd",
+      "fechaArchivo": "2026-02-05T10:30:38",
+      "archivo": "AR-AUDITOR",
+      "tablaSQL": "AUDITOR",
+      "registro": "AR-AUDITOR-REC",
+      "clave": [
+        "EMPRESA-AUDIT",
+        "PLANTA-AUDIT",
+        "FECHA-AUDIT",
+        "HORA-AUDIT"
+      ],
+      "camposClave": [
+        {
+          "nombre": "EMPRESA-AUDIT",
+          "offset": 0,
+          "longitud": 8
+        },
+        {
+          "nombre": "PLANTA-AUDIT",
+          "offset": 8,
+          "longitud": 8
+        },
+        {
+          "nombre": "FECHA-AUDIT",
+          "offset": 16,
+          "longitud": 8
+        },
+        {
+          "nombre": "HORA-AUDIT",
+          "offset": 24,
+          "longitud": 8
+        }
+      ]
+    },
+    {
+      "archivoXFD": "campmc.xfd",
+      "fechaArchivo": "2025-10-08T10:25:20",
+      "archivo": "AR-CAMPMC",
+      "tablaSQL": "CAMPMC",
+      "registro": "AR-CAMPMC-REC",
+      "clave": [
+        "EMPRESA-CAMPMC",
+        "PLANTA-CAMPMC",
+        "CODIGO-CAMPMC"
+      ],
+      "camposClave": [
+        {
+          "nombre": "EMPRESA-CAMPMC",
+          "offset": 0,
+          "longitud": 8
+        },
+        {
+          "nombre": "PLANTA-CAMPMC",
+          "offset": 8,
+          "longitud": 8
+        },
+        {
+          "nombre": "CODIGO-CAMPMC",
+          "offset": 16,
+          "longitud": 8
+        }
+      ]
+    },
+    {
+      "archivoXFD": "campos.xfd",
+      "fechaArchivo": "2016-11-03T09:38:40",
+      "archivo": "AR-CAMPOS",
+      "tablaSQL": "CAMPOS",
+      "registro": "AR-CAMPOS-REC",
+      "clave": [
+        "EMPRESA-CODIGO",
+        "PLANTA-CODIGO",
+        "CAMPO-CODIGO"
+      ],
+      "camposClave": [
+        {
+          "nombre": "EMPRESA-CODIGO",
+          "offset": 0,
+          "longitud": 8
+        },
+        {
+          "nombre": "PLANTA-CODIGO",
+          "offset": 8,
+          "longitud": 8
+        },
+        {
+          "nombre": "CAMPO-CODIGO",
+          "offset": 16,
+          "longitud": 12
+        }
+      ]
+    },
+    {
+      "archivoXFD": "camsus.xfd",
+      "fechaArchivo": "2025-10-08T10:25:20",
+      "archivo": "AR-CAMSUS",
+      "tablaSQL": "CAMSUS",
+      "registro": "AR-CAMSUS-REC",
+      "clave": [
+        "CAMSUS-PAT"
+      ],
+      "camposClave": [
+        {
+          "nombre": "CAMSUS-PAT",
+          "offset": 0,
+          "longitud": 10
+        }
+      ]
+    },
+    {
+      "archivoXFD": "canales.xfd",
+      "fechaArchivo": "2016-11-03T09:38:40",
+      "archivo": "AR-CANALES",
+      "tablaSQL": "CANALES",
+      "registro": "AR-CANALES-REC",
+      "clave": [
+        "NRO-CANALES"
+      ],
+      "camposClave": [
+        {
+          "nombre": "NRO-CANALES",
+          "offset": 0,
+          "longitud": 8
+        }
+      ]
+    },
+    {
+      "archivoXFD": "etapa.xfd",
+      "fechaArchivo": "2006-09-27T11:20:31",
+      "archivo": "AR-ETAPA",
+      "tablaSQL": "ETAPA",
+      "registro": "AR-ETAPA-REC",
+      "clave": [
+        "ETAPA-CODIGO"
+      ],
+      "camposClave": [
+        {
+          "nombre": "ETAPA-CODIGO",
+          "offset": 0,
+          "longitud": 3
+        }
+      ]
+    },
+    {
+      "archivoXFD": "etapas.xfd",
+      "fechaArchivo": "2026-10-27T10:36:39",
+      "archivo": "AR-ETAPA",
+      "tablaSQL": "ETAPAS",
+      "registro": "AR-ETAPA-REC",
+      "clave": [
+        "ETAPA_CODIGO"
+      ],
+      "camposClave": [
+        {
+          "nombre": "ETAPA_CODIGO",
+          "offset": 0,
+          "longitud": 3
+        }
+      ]
+    }
+  ]
+}
